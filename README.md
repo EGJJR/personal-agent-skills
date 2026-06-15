@@ -56,9 +56,11 @@ npx skills add EGJJR/personal-agent-skills -g -y
 | using-agent-skills | addyosmani/agent-skills |
 | write-a-skill | builtin |
 | zoom-out | builtin |
+| swiftui-ui-patterns | dimillian/skills |
 
 ## Sources
 
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
+- [dimillian/skills](https://github.com/dimillian/skills)
